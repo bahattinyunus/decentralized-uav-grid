@@ -202,3 +202,7 @@ Bu proje Türkiye'nin teknolojik bağımsızlığına katkı sunmayı amaçlayan
 ## 📄 Lisans
 
 Decentralized UAV Grid (DUG) **MIT Lisansı** ile korunmaktadır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
