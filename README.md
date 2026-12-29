@@ -4,9 +4,6 @@
 
 # 🛸 Decentralized UAV Grid (DUG)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Version](https://img.shields.io/badge/version-1.0.0--alpha-blue.svg)
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-brightgreen.svg)
 ![C++](https://img.shields.io/badge/C++-14%2F17-blue.svg)
